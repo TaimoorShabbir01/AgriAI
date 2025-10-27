@@ -1,0 +1,11 @@
+{
+  "name": "agriai-site",
+  "version": "1.0.0",
+  "description": "Static marketing site for AgriAI hosted locally with a lightweight Node server.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
